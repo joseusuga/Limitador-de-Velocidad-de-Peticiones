@@ -1,0 +1,12 @@
+### Listar items (debería permitir 10 en 30s)
+GET http://127.0.0.1:8000/api/items
+
+### Login (3 por minuto)
+POST http://127.0.0.1:8000/auth/login
+Content-Type: application/json
+
+{ "username": "jose", "password": "123456" }
+
+### Intentar con token
+GET http://127.0.0.1:8000/api/items
+Authorization: Bearer token-jose
